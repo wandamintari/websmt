@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #f4f8f1;
+  --color-brand-100: #e3efdc;
+  --color-brand-500: #4ca33a;
+  --color-brand-600: #3b8a2e;
+  --color-brand-700: #4a943e;
+  --color-brand-800: #2d6a24;
+  --color-brand-900: #040905;
+  --color-brand-950: #0f2e1b;
+  --color-accent: #f2b230;
+  --color-accent-dark: #d99a14;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 72rem;
+  margin-inline: auto;
+  padding: 3.5rem 1rem;
+}
+.title {
+  margin-top: 1rem;
+  font-size: 2.25rem;
+  line-height: 1.12;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+.intro {
+  margin: 1.25rem 0 2.25rem;
+  max-width: 42rem;
+  font-size: 1.125rem;
+  line-height: 1.625;
+  color: #4b5563;
+}
+.label {
+  color: #2d6a24;
+  font-size: .875rem;
+  font-weight: 700;
+}
+.label::before {
+  content: "";
+  display: inline-block;
+  width: .5rem;
+  height: .5rem;
+  margin-right: .5rem;
+  border-radius: 50%;
+  background: #f2b230;
+}
+.action {
+  display:inline-block;
+  cursor:pointer;
+  border-radius:999px;
+  background:#0f2e1b;
+  color:white;
+  padding:.75rem 1.5rem;
+  font-size:.875rem;
+  font-weight:600;
+  transition:background-color .25s;
+}
+.action:hover { background:#2d6a24; }
+.quote label { min-width:0; font-size:.875rem; font-weight:600; }
+.quote :is(input, select, textarea) {
+  display:block;
+  width:100%;
+  margin-top:.5rem;
+  border:1px solid #e3efdc;
+  border-radius:.75rem;
+  background:#f4f8f1;
+  padding:.75rem;
+  font-size:1rem;
+  font-weight:400;
+}
+@media(min-width:40rem) { .title {font-size:3rem;} }
+@media(min-width:48rem) { .wrap {padding-block:5rem;} }
+html {
+  scroll-padding-top: 110px;
+}
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+summary::after {
+  content: "+";
+  color: var(--color-brand-800);
+}
+details[open] summary::after {
+  content: "−";
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateX(9%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+  main > section:first-child,
+  .fleet-card,
+  details[open] p,
+  header nav + ul {
+    animation: rise 0.48s ease-out backwards;
+  }
+  main h1 {
+    animation: rise 0.55s 0.08s backwards;
+  }
+  main h1 + p {
+    animation: rise 0.55s 0.16s backwards;
+  }
+  main section:first-child > div > img,
+  .truck {
+    animation: arrive 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  }
+  .fleet-card:nth-child(2) {
+    animation-delay: 0.06s;
+  }
+  .fleet-card:nth-child(3) {
+    animation-delay: 0.12s;
+  }
+  .fleet-card:nth-child(4) {
+    animation-delay: 0.18s;
+  }
+  .fleet-card,
+  .truck,
+  main a.rounded-full {
+    transition:
+      translate 0.32s,
+      box-shadow 0.32s,
+      background-color 0.32s;
+  }
+  @media (hover: hover) {
+    .fleet-card:hover,
+    main a.rounded-full:hover {
+      translate: 0 -4px;
+      box-shadow: 0 14px 32px #0f2e1b12;
+    }
+    .fleet-card:hover .truck {
+      translate: -3% 0;
+    }
+  }
+  @supports (animation-timeline: view()) {
+    main > section + section {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 32%;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* Animasi informasi cakupan wilayah */
+
+@keyframes coverageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .coverage-detail {
+    animation: coverageFadeIn 0.45s ease-out both;
+  }
+}
