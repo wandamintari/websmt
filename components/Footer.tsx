@@ -281,16 +281,16 @@ export default function Footer() {
 
           </div>
 
-          {/* Copyright */}
-          <div className="border-t border-white/15 py-6">
-            <p className="pr-14 text-xs leading-relaxed text-brand-100/80 sm:text-sm">
-              © {new Date().getFullYear()}{" "}
-              <span className="font-medium text-white">
-                PT. Sukses Maju Transport.
-              </span>{" "}
-              All Rights Reserved.
-            </p>
-          </div>
+         {/* Copyright */}
+<div className="border-t border-white/15 py-6">
+  <p className="pr-14 text-xs leading-relaxed text-brand-100/80 sm:text-sm">
+    © 2026{" "}
+    <span className="font-medium text-white">
+      PT. Sukses Maju Transport.
+    </span>{" "}
+    All Rights Reserved.
+  </p>
+</div>
 
         </div>
       </footer>
