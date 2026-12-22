@@ -1,3 +1,10 @@
+import {
+  FileText,
+  Network,
+  UsersRound,
+  Headset,
+  Wallet,
+} from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import CoverageMap from "@/components/CoverageMap";
@@ -112,8 +119,20 @@ export default function Home() {
           <h2 className="mt-3 text-3xl font-bold leading-tight text-brand-950 sm:text-4xl">
             Mitra Tepercaya untuk Kebutuhan Transportasi Anda
           </h2>
-          <p className="mt-6 leading-relaxed text-gray-600">
-            PT Sukses Maju Transport (SMT) merupakan perusahaan yang bergerak di bidang penyewaan armada truk untuk berbagai kebutuhan bisnis. Didukung oleh legalitas perusahaan yang lengkap, kami berkomitmen membangun hubungan kerja sama jangka panjang melalui layanan yang andal dan fleksibel.
+          <p className="mt-6 text-justify leading-relaxed text-gray-600">
+            PT. SUKSES MAJU TRANSPORT (SMT TRANSPORT) adalah
+            perusahaan yang bergerak di bidang Jasa Ekspedisi Angkutan
+            Barang yang didirikan berdasarkan Akta Notaris No. 1061 dan
+            Pengesahan Kemenkumham Nomor : AHU-00086.AH.02.01. Tahun
+            2014 yang berkedudukan di wilayah Bekasi.
+            SMT Transport adalah merupakan Branding divisi bisnis dari PT.
+            SUKSES MAJU TRANSPORT yang khusus melayani di bidang
+            ekspedisi pengiriman barang di Jabodetabek dan Banten
+            Dukungan Sumberdaya Manusia yang berpengalaman dan
+            berkompeten merupakan andalan bagi kami untuk berkomitmen
+            memberikan pelayanan kepada semua pengguna jasa PT. SUKSES
+            MAJU TRANSPORT (SMT TRANSPORT) dalam hal ketepatan waktu,
+            Keamanan dan Kenyamanan Pelanggan.
           </p>
           <Link
             href="/kontak"
@@ -146,6 +165,217 @@ export default function Home() {
   ))}
 </div>
       </section>
+
+      {/* Visi dan Misi */}
+<section className="bg-white">
+  <div className="mx-auto max-w-6xl px-4 py-20">
+
+    {/* Heading */}
+    <div className="mb-12 text-center">
+      <div className="mb-4 flex items-center justify-center gap-2">
+        <span className="h-2 w-2 rounded-full bg-accent" />
+
+        <p className="text-sm font-bold text-brand-600">
+          Visi & Misi
+        </p>
+      </div>
+
+      <h2 className="text-3xl font-extrabold tracking-tight text-brand-950 sm:text-4xl">
+        Tujuan dan{" "}
+        <span className="text-brand-600">
+          Komitmen Kami
+        </span>
+      </h2>
+    </div>
+
+    <div className="grid gap-6 md:grid-cols-2">
+
+      {/* Visi */}
+      <div className="group relative overflow-hidden rounded-3xl bg-brand-950 p-8 text-white transition-all duration-500 hover:-translate-y-2 hover:shadow-xl md:p-10">
+
+        {/* Dekorasi */}
+        <div className="absolute -right-16 -bottom-16 h-56 w-56 rounded-full border border-white/10 transition-transform duration-700 group-hover:scale-125" />
+
+        <div className="absolute -right-24 -bottom-24 h-80 w-80 rounded-full border border-white/10 transition-transform duration-700 group-hover:scale-110" />
+
+        <div className="relative z-10">
+
+          {/* Icon Visi */}
+          <div className="mb-8 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 text-accent">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              strokeWidth={1.6}
+              stroke="currentColor"
+              className="h-8 w-8"
+              aria-hidden="true"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M2.036 12.322a1.012 1.012 0 0 1 0-.644C3.423 7.51 7.36 4.5 12 4.5s8.577 3.01 9.964 7.178c.07.207.07.437 0 .644C20.577 16.49 16.64 19.5 12 19.5s-8.577-3.01-9.964-7.178Z"
+              />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+          </div>
+
+          <h3 className="text-3xl font-bold">
+            Visi Kami
+          </h3>
+
+          <p className="mt-5 text-justify text-base leading-8 text-brand-100">
+            Menjadi perusahaan jasa ekspedisi pengiriman
+            barang tepercaya di Indonesia yang menghadirkan
+            solusi transportasi terintegrasi dan inovatif.
+          </p>
+        </div>
+      </div>
+
+      {/* Misi */}
+      <div className="group rounded-3xl border border-brand-100 bg-brand-50 p-8 transition-all duration-500 hover:-translate-y-2 hover:shadow-xl md:p-10">
+
+        {/* Icon Misi */}
+        <div className="mb-8 flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-100 text-brand-600">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            strokeWidth={1.6}
+            stroke="currentColor"
+            className="h-8 w-8"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="9" />
+            <circle cx="12" cy="12" r="5" />
+            <circle cx="12" cy="12" r="1.5" />
+          </svg>
+        </div>
+
+        <h3 className="text-3xl font-bold text-brand-950">
+          Misi Kami
+        </h3>
+
+        <div className="mt-5 space-y-5">
+          {[
+            "Mengembangkan dan memberdayakan sumber daya manusia yang kompeten di bidang ekspedisi dan pengiriman barang.",
+            "Mengutamakan kepuasan pelanggan melalui pelayanan yang profesional serta membangun hubungan kerja sama yang saling menguntungkan.",
+          ].map((item, index) => (
+            <div
+              key={index}
+              className="flex items-start gap-4"
+            >
+              <div className="mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-brand-600 text-xs font-bold text-white">
+                {index + 1}
+              </div>
+
+              <p className="text-justify leading-7 text-gray-600">
+                {item}
+              </p>
+            </div>
+          ))}
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+{/* Keunggulan Layanan */}
+<section className="bg-brand-50">
+  <div className="mx-auto max-w-6xl px-4 py-20">
+
+    {/* Heading */}
+    <div className="mx-auto mb-14 max-w-2xl text-center">
+      <div className="mb-4 flex items-center justify-center gap-2">
+        <span className="h-2 w-2 rounded-full bg-accent" />
+
+        <p className="text-sm font-bold text-brand-600">
+          Keunggulan Layanan
+        </p>
+      </div>
+
+      <h2 className="text-3xl font-extrabold tracking-tight text-brand-950 sm:text-4xl">
+        Mengapa Memilih{" "}
+        <span className="text-brand-600">
+          SMT?
+        </span>
+      </h2>
+
+      <p className="mt-5 leading-relaxed text-gray-600">
+        Kami memahami bahwa setiap bisnis memiliki kebutuhan
+        transportasi yang berbeda. Karena itu, kami menyediakan
+        layanan yang memudahkan Anda dalam mengelola kebutuhan
+        distribusi sehari-hari.
+      </p>
+    </div>
+
+    {/* Card Keunggulan */}
+    <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
+      {[
+        {
+          icon: FileText,
+          title: "Tagihan Perusahaan",
+          description:
+            "Sistem penagihan dengan invoice untuk memudahkan administrasi dan pencatatan keuangan perusahaan.",
+        },
+        {
+          icon: Network,
+          title: "Jangkauan Luas",
+          description:
+            "Mendukung kebutuhan distribusi di berbagai wilayah perkotaan hingga kawasan industri.",
+        },
+        {
+          icon: UsersRound,
+          title: "Tenaga Profesional",
+          description:
+            "Didukung oleh tim yang kompeten dan berpengalaman dalam bidang transportasi dan pengiriman barang.",
+        },
+        {
+          icon: Headset,
+          title: "Layanan Pelanggan Khusus",
+          description:
+            "Tim layanan pelanggan yang siap membantu Anda dalam koordinasi dan kebutuhan operasional.",
+        },
+        {
+          icon: Wallet,
+          title: "Harga Kompetitif",
+          description:
+            "Penawaran harga yang disesuaikan dengan kebutuhan armada dan periode sewa perusahaan Anda.",
+        },
+      ].map((item) => {
+        const Icon = item.icon;
+
+        return (
+          <div
+            key={item.title}
+            className="group rounded-3xl border border-brand-100 bg-white p-6 transition-all duration-500 hover:-translate-y-2 hover:border-brand-950 hover:bg-brand-950 hover:shadow-xl"
+          >
+            {/* Icon */}
+            <div className="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-50 text-brand-600 transition-all duration-500 group-hover:scale-110 group-hover:bg-white/10 group-hover:text-accent">
+              <Icon
+                size={28}
+                strokeWidth={1.7}
+                aria-hidden="true"
+              />
+            </div>
+
+            {/* Judul */}
+            <h3 className="mb-3 text-lg font-bold leading-snug text-brand-950 transition-colors duration-300 group-hover:text-white">
+              {item.title}
+            </h3>
+
+            {/* Deskripsi */}
+            <p className="text-sm leading-relaxed text-gray-600 transition-colors duration-300 group-hover:text-brand-100">
+              {item.description}
+            </p>
+          </div>
+        );
+      })}
+    </div>
+
+  </div>
+</section>
 
       {/* Armada */}
       <section className="bg-white">
